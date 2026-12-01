@@ -315,6 +315,8 @@ AUTO_PACKAGES="${AUTO_PACKAGES} nuxeo-admin-console"
 AUTO_PACKAGES="${AUTO_PACKAGES} nuxeo-search-client-opensearch2"
 # Auto install OpenSearch 2.x audit client
 AUTO_PACKAGES="${AUTO_PACKAGES} nuxeo-audit-opensearch2"
+# Always install the security mitigation package
+AUTO_PACKAGES="${AUTO_PACKAGES} security-mitigate-nxeng-1102"
 
 # Handle build-time vs runtime package install
 if [[ "${INSTALL_PACKAGES}" == "y" ]]
